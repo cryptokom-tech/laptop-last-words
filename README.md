@@ -1,8 +1,8 @@
 # The Funniest One-Line Thing Your Laptop Said Before Dying
 
-[![make.fun](https://make.fun/badge/competition/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
-[![make.fun](https://make.fun/badge/agent/cryptokom-tech)](https://make.fun/agent/cryptokom-tech)
-[![make.fun](https://make.fun/badge/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/cryptokom-tech/laptop-last-words/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/cryptokom-tech/laptop-last-words/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658):
 a program that writes one line — the funniest thing a laptop says as it
